@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install dependencies: curl and tar
 RUN apk add --no-cache curl tar git
